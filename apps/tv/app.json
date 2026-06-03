@@ -1,12 +1,13 @@
 {
   "expo": {
-    "name": "HelloWorldTV",
-    "slug": "HelloWorldTV",
+    "name": "HelloWorldTVTVTVTV",
+    "slug": "HelloWorldTVTVTVTV",
     "icon": "../../packages/source/assets/images/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "icon": "../../packages/source/assets/expo.icon"
+      "icon": "../../packages/source/assets/expo.icon",
+      "bundleIdentifier": "com.kitten.HelloWorldTVTVTVTV"
     },
     "android": {
       "adaptiveIcon": {
@@ -15,7 +16,8 @@
         "backgroundImage": "../../packages/source/assets/images/android-icon-background.png",
         "monochromeImage": "../../packages/source/assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.kitten.HelloWorldTVTVTVTV"
     },
     "web": {
       "output": "static",
